@@ -1,0 +1,5 @@
+{
+  "name": "Horizon Expand AI",
+  "description": "A minimalist, high-performance AI image outpainting tool powered by Gemini 2.5.",
+  "requestFramePermissions": []
+}
